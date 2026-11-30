@@ -1,0 +1,5 @@
+../Drivers/Modules/led.c:10:6:led_init	4	static
+../Drivers/Modules/led.c:39:6:DMA_init	4	static
+../Drivers/Modules/led.c:78:6:ADC_Config	4	static
+../Drivers/Modules/led.c:103:6:GPIO_Config	4	static
+../Drivers/Modules/led.c:119:10:Read_ADC	16	static
